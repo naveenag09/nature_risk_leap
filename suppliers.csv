@@ -1,0 +1,11 @@
+﻿Supplier_ID,Name,Latitude,Longitude,Material_Type
+S001,Amazon Basin Timber,-3.4653,-62.2159,Timber
+S002,Congo Basin Rubber,-0.228,15.8277,Rubber
+S003,Mekong Delta Rice,10.2899,105.8625,Rice
+S004,London HQ Office,51.5074,-0.1278,Admin
+S005,New York Logistics,40.7128,-74.006,Logistics
+S006,Queensland Mining,-20.9176,142.7028,Minerals
+S007,German Auto Parts,52.52,13.405,Manufacturing
+S008,Borneo Palm Oil,1.3733,114.6213,Palm Oil
+S009,Kenyan Tea Farm,-0.0236,37.9062,Agriculture
+S010,Brazilian Beef Ranch,-10.3333,-53.2,Beef
